@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="90dp"
+    android:viewportWidth="160"
+    android:viewportHeight="90">
+    <path android:fillColor="#1A73E8" android:pathData="M0,0h160v90h-160z" />
+    <!-- Globe -->
+    <path
+        android:pathData="M80,17a28,28 0,1 0,0.1 0z M52,45h56 M80,17c-18,14 -18,42 0,56 M80,17c18,14 18,42 0,56"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3" />
+</vector>
